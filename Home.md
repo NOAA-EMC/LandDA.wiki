@@ -11,6 +11,7 @@ Welcome to the LandDA wiki!
 2. Energy budget plots [Examples](https://drive.google.com/drive/folders/1XPr7-Dt-5fQRbAAwC8fwGhxzYiYaDU-5?usp=sharing)
 3. O-F
 ## METplus verification package capabilities:
+This package has been designed to initially recreated all the verification capabilities that were present within the VSDB Global Verification Package (Grid-to-Grid Verification, Grid-to-Observations Verification, Precipitation Verification, Satellite Verification, Tropical Cyclone Verification, 2D Lat-Lon Maps Verification, Data Assimilation Verification). 
 * ### Reformat Tools create: 
 1. Point NetCDF  and Gridded NetCDF obs data from ASCII point, BUFR point, MADIS point, HDF LIDAR, IODA point data.
 2. Gridded NetCDF data from MODIS and WWMCA obs data
