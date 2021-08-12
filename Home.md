@@ -16,12 +16,12 @@ Welcome to the LandDA wiki!
 2. Gridded NetCDF data from MODIS and WWMCA obs data
 3. Gidded NetCDF data from Gridded Fcst and Anly data
 4. DLand NetCDF data from ASCII land data
-* ### Statistic tools:
+* ### Statistic Tools:
 1. **GridDiag**: Creates histograms (probability distributions when normalized) for an arbitrary collection of data fields and levels.
 2. **EnsembleStat**: Provide useful statistical information on the relationship between observation data (in both grid and point formats) to an ensemble forecast. 
 3. **PointStat**: Provides the infrastructure to read in gridded model data and netCDF point observation data to perform grid-to-point (grid-to-obs) verification.
-* ### Analysis tools:
-**Stat-Analysis tool** : Can tie together results from other MET tools (including PointStat, GridStat, EnsembleStat, and WaveletStat) and provide summary statistical information.
+* ### Analysis Tools:
+**Stat-Analysis** : Can tie together results from other MET tools (including PointStat, GridStat, EnsembleStat, and WaveletStat) and provide summary statistical information.
 * ### Plot tools:
 1. **Plot data plane**
 2. **Plot point obs**
