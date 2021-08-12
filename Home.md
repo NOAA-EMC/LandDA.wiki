@@ -22,7 +22,7 @@ Welcome to the LandDA wiki!
 3. **PointStat**: Provides the infrastructure to read in gridded model data and netCDF point observation data to perform grid-to-point (grid-to-obs) verification.
 * ### Analysis Tools:
 **Stat-Analysis** : Can tie together results from other MET tools (including PointStat, GridStat, EnsembleStat, and WaveletStat) and provide summary statistical information.
-* ### Plot tools:
+* ### Plot Tools:
 1. **Plot data plane**
 2. **Plot point obs**
 3. **Plot MODE field**
