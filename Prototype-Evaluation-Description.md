@@ -4,7 +4,7 @@
 ### 3. Vsbd verification 
 ## Python scripts evaluations:
 * ### Synthetic Snow depth evaluation experiment 
-* Comparing true model run (with observed atmospheric forcing) with OI data assimilation output, checking:
+* Comparing true model run (with observed atmospheric forcing) with OI data assimilation output ([Flowchart](https://drive.google.com/drive/folders/1DoKT56QR2bODJpb8mlzxKdugzXFx1ZtY?usp=sharing)), checking:
 1. Water budget plots [Examples](https://drive.google.com/drive/folders/1MyxPloQFTwb4g8YZQF1D0hZ6JR8A6bY6?usp=sharing)
 2. Energy budget plots [Examples](https://drive.google.com/drive/folders/1XPr7-Dt-5fQRbAAwC8fwGhxzYiYaDU-5?usp=sharing)
 3. O-F
